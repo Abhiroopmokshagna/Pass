@@ -1,0 +1,9 @@
+Hi ,
+
+As we work on setting up the central orchestrator to route user requests across our L0, L1, and L2 agents, we need to capture a clear picture of what each agent handles, the internal jargon/acronyms users rely on, and the boundaries between different teams so the orchestrator can route accurately without missteps.
+
+To collect these details cleanly in one place, I put together a first draft of an Excel intake sheet: [Insert OneDrive Link]
+
+Before I share this broadly with the other teams, I wanted to run it by you first to get your opinion and make sure the structure aligns with what you have in mind. Whenever you get a quick minute to glance at it, please let me know if anything looks off or if there's anything you'd like me to add or trim.
+
+Thanks!
