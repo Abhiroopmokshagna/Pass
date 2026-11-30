@@ -7,3 +7,7 @@ To collect these details cleanly in one place, I put together a first draft of a
 Before I share this broadly with the other teams, I wanted to run it by you first to get your opinion and make sure the structure aligns with what you have in mind. Whenever you get a quick minute to glance at it, please let me know if anything looks off or if there's anything you'd like me to add or trim.
 
 Thanks!
+
+
+
+Quick update: Finalized the ADK Orchestrator Agent Intake template (covering L0/L1/L2 scope, internal jargon, workflows, and technical metadata) and dropped an email to *** with the OneDrive link for a quick review before rolling it out to the agent teams.
